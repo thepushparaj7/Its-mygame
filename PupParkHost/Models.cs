@@ -122,6 +122,7 @@ public class SkyGate : Box
 
 public struct Particle
 {
+    public partile(){}
     public float X, Y, Vx, Vy, Size, Life, MaxLife;
     public Color Color;
     public Color CoreColor = Color.White;
