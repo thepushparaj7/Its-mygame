@@ -120,7 +120,7 @@ public class SkyGate : Box
     public float OpenOffset;
 }
 
-public struct Particle
+public class Particle
 {
     public Partile(){}
     public float X, Y, Vx, Vy, Size, Life, MaxLife;
